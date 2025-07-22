@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TravelCast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <img src="images/skycue.png" alt="SkyCue Logo" class="logo-img" />
+    <input type="text" id="cityInput" placeholder="Enter a city" />
+    <button id="getWeatherBtn">Get Weather</button>
+    <button id="getLocationBtn">Use My Location</button>
+    <div id="loading" style="display: none;">Loading...</div>
+   
+    <div id="weatherResult" style="display: none;">
+      <h2 id="cityName"></h2>
+      <p id="temperature"></p>
+      <p id="condition"></p>
+      <img id="weatherIcon" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
