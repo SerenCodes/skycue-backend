@@ -35,7 +35,6 @@ button.addEventListener("click", async function () {
   const city = cityInput.value.trim();
   if (!city) return alert("Please enter a city!");
 
-  weatherResult.innerHTML = "";
   weatherResult.style.display = "none";
   loading.style.display = "block";
 
@@ -68,7 +67,6 @@ button.addEventListener("click", async function () {
 
 // Geolocation weather fetch
 getLocationBtn.addEventListener("click", () => {
-  weatherResult.innerHTML = "";
   weatherResult.style.display = "none";
   loading.style.display = "block";
 
