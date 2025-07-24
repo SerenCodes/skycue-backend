@@ -26,7 +26,7 @@
 
 Below is a quick demo showing SkyCue in action:
 
-![SkyCue Demo](images/skycue-demo.gif)
+![SkyCue Demo](images/ezgif.com-effects.gif)
 
 *Search for London, then Paris without refreshing, and finally use location-based weather.*
 
@@ -35,3 +35,29 @@ Below is a quick demo showing SkyCue in action:
 ```bash
 git clone https://github.com/SerenCodes/SkyCue.git
 cd SkyCue
+```
+
+## ⚙️ Usage 
+
+1. Clone the repo and open the `index.html` file in your browser.  
+2. Enter a city name in the search bar or click the location button to get weather for your current location.  
+3. Watch the seasonal backgrounds change based on the weather and season!  
+4. Refresh or search new cities anytime to see updated weather info.
+
+
+## 🖼️ Background Image Credits
+
+SkyCue uses seasonal background images sourced from Unsplash, all free to use under the Unsplash License. Credits to the photographers:
+
+🍁 Autumn – Isaac Quesada
+
+🌸 Spring – Godwill Gira Mude
+
+❄️ Winter – Muhammad Ashraf
+
+🌇 Summer – Possibly Achmad Rizkynanda Noor (unsure, will update if confirmed)
+
+🌀 Default Background – chuttersnap
+
+
+📌 All images remain the property of their respective creators and are used following Unsplash’s free-use license.
